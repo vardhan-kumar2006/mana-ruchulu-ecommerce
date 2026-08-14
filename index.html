@@ -1,0 +1,425 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Mana Ruchulu (మనా రుచులు) | Authentic South Indian Pickles & Spices</title>
+  <meta name="description" content="Authentic home-style Telugu pickles, Guntur spices, roasted podis, traditional sweets, and filter coffee. Delivery across India and Worldwide.">
+  
+  <!-- Google Fonts: Outfit (Headings) & Inter (Body Text) -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Outfit:wght@500;600;700;800&display=swap" rel="stylesheet">
+  
+  <!-- FontAwesome Icons for UI -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+  
+  <!-- Main CSS Design System -->
+  <link rel="stylesheet" href="index.css">
+</head>
+<body>
+
+  <!-- Top Announcement Bar -->
+  <div class="top-bar">
+    <div class="container top-bar-content">
+      <div class="announcement" id="top-announcement">
+        <i class="fa-solid fa-truck-fast"></i> <span data-en="FREE Shipping on orders over ₹999 | Worldwide Express Delivery Available" data-te="₹999 కంటే ఎక్కువ ఆర్డర్‌లపై ఉచిత షిప్పింగ్ | ప్రపంచవ్యాప్త డెలివరీ లభ్యం">FREE Shipping on orders over ₹999 | Worldwide Express Delivery Available</span>
+      </div>
+      <div class="top-controls">
+        <!-- Currency Selector -->
+        <div class="toggle-control">
+          <i class="fa-solid fa-coins"></i>
+          <select id="currency-select">
+            <option value="INR">INR (₹)</option>
+            <option value="USD">USD ($)</option>
+          </select>
+        </div>
+        <!-- Language Switcher -->
+        <button id="lang-toggle-btn" class="lang-btn">
+          <i class="fa-solid fa-language"></i> <span id="lang-label">తెలుగు</span>
+        </button>
+      </div>
+    </div>
+  </div>
+
+  <!-- Header / Navigation -->
+  <header class="main-header">
+    <div class="container header-container">
+      <!-- Brand Logo -->
+      <a href="#" class="brand-logo">
+        <div class="logo-icon"><i class="fa-solid fa-pepper-hot"></i></div>
+        <div class="logo-text">
+          <span class="brand-name">Mana Ruchulu</span>
+          <span class="brand-telugu">మనా రుచులు</span>
+        </div>
+      </a>
+
+      <!-- Search Bar -->
+      <div class="search-box">
+        <i class="fa-solid fa-magnifying-glass search-icon"></i>
+        <input type="text" id="search-input" placeholder="Search Avakaya, Gongura, Kandi Podi..." data-en-ph="Search Avakaya, Gongura, Kandi Podi..." data-te-ph="ఆవకాయ, గోంగూర, కంది పొడి శోధించండి...">
+      </div>
+
+      <!-- Action Buttons -->
+      <div class="header-actions">
+        <button class="btn btn-feast-trigger" id="open-feast-builder">
+          <i class="fa-solid fa-box-open"></i>
+          <span data-en="Feast Box Builder" data-te="ఫీస్ట్ బాక్స్ బిల్డర్">Feast Box Builder</span>
+        </button>
+
+        <button class="cart-trigger-btn" id="open-cart-btn" aria-label="Open Shopping Cart">
+          <i class="fa-solid fa-basket-shopping"></i>
+          <span class="cart-count-badge" id="cart-badge">0</span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <!-- Category Nav Bar -->
+  <nav class="category-nav">
+    <div class="container nav-container">
+      <ul class="nav-links">
+        <li><button class="nav-btn active" data-category="all" data-en="All Flavors" data-te="అన్ని రుచులు">All Flavors</button></li>
+        <li><button class="nav-btn" data-category="veg-pickles" data-en="Veg Pickles" data-te="శాకాహార పచ్చళ్ళు">Veg Pickles</button></li>
+        <li><button class="nav-btn" data-category="nonveg-pickles" data-en="Non-Veg Pickles" data-te="మాంసాహార పచ్చళ్ళు">Non-Veg Pickles</button></li>
+        <li><button class="nav-btn" data-category="podis" data-en="Podis & Spices" data-te="పొడులు & మసాలాలు">Podis & Spices</button></li>
+        <li><button class="nav-btn" data-category="sweets" data-en="Sweets & Snacks" data-te="తీపి & పిండివంటలు">Sweets & Snacks</button></li>
+        <li><button class="nav-btn" data-category="coffee" data-en="Filter Coffee" data-te="ఫిల్టర్ కాఫీ">Filter Coffee</button></li>
+      </ul>
+    </div>
+  </nav>
+
+  <!-- Hero Section -->
+  <section class="hero-section">
+    <div class="hero-overlay"></div>
+    <div class="container hero-content">
+      <div class="hero-badge">
+        <i class="fa-solid fa-award"></i> <span data-en="100% Homemade & Preservative-Free" data-te="100% ఇంటి తయారీ & ప్రిజర్వేటివ్‌లు లేవు">100% Homemade & Preservative-Free</span>
+      </div>
+      <h1 data-en="Authentic Home-Style Telugu Pickles & Spices" data-te="అసలైన ఇంటి రుచులు - ఆంధ్రా పచ్చళ్ళు & సుగంధ ద్రవ్యాలు">
+        Authentic Home-Style Telugu Pickles & Spices
+      </h1>
+      <p data-en="Handcrafted in small batches using traditional family recipes, pure cold-pressed sesame oil, and Guntur Teja red chilies." data-te="పరంపరాగత కుటుంబ వంటకాలతో, స్వచ్ఛమైన న్యాచురల్ నూనెలు మరియు గుంటూరు మిర్చితో తయారుచేసిన రుచులు.">
+        Handcrafted in small batches using traditional family recipes, pure cold-pressed sesame oil, and Guntur Teja red chilies.
+      </p>
+      <div class="hero-cta-group">
+        <button class="btn btn-primary" id="hero-shop-btn" data-en="Explore Products" data-te="ఉత్పత్తులను చూడండి">Explore Products</button>
+        <button class="btn btn-secondary" id="hero-fire-btn">
+          🔥 <span data-en="Authentic Guntur Fire" data-te="గుంటూరు కారం స్పెషల్">Authentic Guntur Fire</span>
+        </button>
+      </div>
+    </div>
+  </section>
+
+  <!-- Trust Badges -->
+  <section class="trust-section container">
+    <div class="trust-grid">
+      <div class="trust-card">
+        <i class="fa-solid fa-jar"></i>
+        <div>
+          <h4 data-en="Small Batch Crafted" data-te="స్మాల్ బ్యాచ్ తయారీ">Small Batch Crafted</h4>
+          <p data-en="Made fresh every week" data-te="ప్రతి వారం తాజాగా తయారీ">Made fresh every week</p>
+        </div>
+      </div>
+      <div class="trust-card">
+        <i class="fa-solid fa-seedling"></i>
+        <div>
+          <h4 data-en="100% Natural" data-te="100% సహజమైనవి">100% Natural</h4>
+          <p data-en="No artificial colors or chemicals" data-te="రసాయనాలు & రంగులు లేవు">No artificial colors or chemicals</p>
+        </div>
+      </div>
+      <div class="trust-card">
+        <i class="fa-solid fa-plane-departure"></i>
+        <div>
+          <h4 data-en="NRI Worldwide Express" data-te="ప్రపంచవ్యాప్త డెలివరీ">NRI Worldwide Express</h4>
+          <p data-en="Vacuum packaged for travel" data-te="ట్రావెల్ ప్యాకింగ్ లభ్యం">Vacuum packaged for travel</p>
+        </div>
+      </div>
+      <div class="trust-card">
+        <i class="fa-solid fa-heart"></i>
+        <div>
+          <h4 data-en="Grandma's Recipes" data-te="అమ్మమ్మ చేతి వంట">Grandma's Recipes</h4>
+          <p data-en="Passed down generations" data-te="తరతరాల సాంప్రదాయక రుచి">Passed down generations</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Interactive Spice Selector -->
+  <section class="spice-selector-section container">
+    <div class="section-header">
+      <h2 data-en="Select Your Spice Tolerance" data-te="మీ కారం స్థాయిని ఎంచుకోండి">Select Your Spice Tolerance</h2>
+      <p data-en="Filter our homemade pickles and podis by flame intensity" data-te="మీకు నచ్చిన కారం స్థాయి ప్రకారం పచ్చళ్ళను ఎంచుకోండి">Filter our homemade pickles and podis by flame intensity</p>
+    </div>
+
+    <div class="spice-flame-bar">
+      <button class="spice-btn active" data-spice="all">
+        <span data-en="All Levels" data-te="అన్ని స్థాయిలు">All Levels</span>
+      </button>
+      <button class="spice-btn mild" data-spice="mild">
+        🟢 <span data-en="Mild (Kid Friendly)" data-te="తక్కువ కారం (Mild)">Mild (Kid Friendly)</span>
+      </button>
+      <button class="spice-btn medium" data-spice="medium">
+        🟡 <span data-en="Medium (Classic Home)" data-te="మధ్యమ కారం (Medium)">Medium (Classic Home)</span>
+      </button>
+      <button class="spice-btn high" data-spice="high">
+        🔴 <span data-en="High (Spicy Telugu Punch)" data-te="ఎక్కువ కారం (Spicy)">High (Spicy Telugu Punch)</span>
+      </button>
+      <button class="spice-btn guntur" data-spice="guntur">
+        🔥 <span data-en="Authentic Guntur Fire" data-te="గుంటూరు ఫైర్ (Extra Spicy)">Authentic Guntur Fire</span>
+      </button>
+    </div>
+  </section>
+
+  <!-- Main Product Showcase Grid -->
+  <section class="products-section container">
+    <div class="products-grid" id="products-grid">
+      <!-- Injected via JavaScript -->
+    </div>
+  </section>
+
+  <!-- Feast Box Banner Showcase -->
+  <section class="feast-banner-section container">
+    <div class="feast-card-wrapper">
+      <div class="feast-text">
+        <span class="pill-badge" data-en="CUSTOM BUNDLE DISCOUNT" data-te="కస్టమ్ బండిల్ ఆఫర్">CUSTOM BUNDLE DISCOUNT</span>
+        <h2 data-en="Build Your South Indian Feast Box (Save 20%)" data-te="మీ సౌత్ ఇండియన్ ఫీస్ట్ బాక్స్ నిర్మించుకోండి (20% డిస్కౌంట్)">Build Your South Indian Feast Box (Save 20%)</h2>
+        <p data-en="Mix & Match: Pick 2 Homemade Pickles + 2 Fresh Roasted Podis + 1 Heritage Sweet for one special discounted price." data-te="2 పచ్చళ్ళు + 2 పొడులు + 1 తీపి పదార్థం ఎంచుకుని మీ స్వంత గిఫ్ట్ బాక్స్ తయారుచేసుకోండి.">
+          Mix & Match: Pick 2 Homemade Pickles + 2 Fresh Roasted Podis + 1 Heritage Sweet for one special discounted price.
+        </p>
+        <button class="btn btn-primary btn-large" id="open-feast-banner-btn">
+          <i class="fa-solid fa-box-open"></i> <span data-en="Start Customizing Feast Box" data-te="ఫీస్ట్ బాక్స్ తయారుచేయండి">Start Customizing Feast Box</span>
+        </button>
+      </div>
+      <div class="feast-visual">
+        <img src="assets/hero_feast.jpg" alt="South Indian Feast Box">
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="main-footer">
+    <div class="container footer-grid">
+      <div class="footer-col">
+        <div class="logo-text">
+          <span class="brand-name">Mana Ruchulu</span>
+          <span class="brand-telugu">మనా రుచులు</span>
+        </div>
+        <p data-en="Bringing authentic Telugu homemade culinary heritage to kitchens worldwide. 100% natural, hygienic, and prepared with love." data-te="అసలైన తెలుగు ఇంటి రుచులను ప్రపంచవ్యాప్తంగా అందిస్తున్నాము. 100% స్వచ్ఛమైనది.">
+          Bringing authentic Telugu homemade culinary heritage to kitchens worldwide. 100% natural, hygienic, and prepared with love.
+        </p>
+      </div>
+      <div class="footer-col">
+        <h4 data-en="Quick Links" data-te="త్వరిత లింకులు">Quick Links</h4>
+        <ul>
+          <li><a href="#" data-en="Veg Pickles" data-te="శాకాహార పచ్చళ్ళు">Veg Pickles</a></li>
+          <li><a href="#" data-en="Non-Veg Pickles" data-te="మాంసాహార పచ్చళ్ళు">Non-Veg Pickles</a></li>
+          <li><a href="#" data-en="Guntur Podis" data-te="గుంటూరు పొడులు">Guntur Podis</a></li>
+          <li><a href="#" data-en="Traditional Sweets" data-te="సంప్రదాయ తీపి">Traditional Sweets</a></li>
+        </ul>
+      </div>
+      <div class="footer-col">
+        <h4 data-en="NRI & Shipping" data-te="షిప్పింగ్ వివరాలు">NRI & Shipping</h4>
+        <ul>
+          <li><a href="#" data-en="USA & Canada Express" data-te="అమెరికా & కెనడా షిప్పింగ్">USA & Canada Express</a></li>
+          <li><a href="#" data-en="UK & Europe Shipping" data-te="యూకే & యూరోప్ షిప్పింగ్">UK & Europe Shipping</a></li>
+          <li><a href="#" data-en="Vacuum Packing Policy" data-te="వాక్యుమ్ ప్యాకింగ్ నిబంధనలు">Vacuum Packing Policy</a></li>
+        </ul>
+      </div>
+      <div class="footer-col">
+        <h4 data-en="Connect & Support" data-te="సంప్రదించండి">Connect & Support</h4>
+        <p><i class="fa-solid fa-location-dot"></i> Guntur & Hyderabad, India</p>
+        <p><i class="fa-brands fa-whatsapp"></i> +91 98765 43210</p>
+        <p><i class="fa-solid fa-envelope"></i> hello@manaruchulu.com</p>
+      </div>
+    </div>
+    <div class="footer-bottom text-center">
+      <p>&copy; 2026 Mana Ruchulu (మనా రుచులు). Crafted with <i class="fa-solid fa-heart text-danger"></i> for Authentic Food Lovers.</p>
+    </div>
+  </footer>
+
+  <!-- ==================== MODALS & DRAWERS ==================== -->
+
+  <!-- 1. Feast Box Builder Modal -->
+  <div class="modal-backdrop" id="feast-modal">
+    <div class="modal-card modal-large">
+      <div class="modal-header">
+        <h2><i class="fa-solid fa-box-open"></i> <span data-en="Create Your South Indian Feast Box" data-te="మీ ఫీస్ట్ బాక్స్ నిర్మించుకోండి">Create Your South Indian Feast Box</span></h2>
+        <button class="close-modal-btn" id="close-feast-modal">&times;</button>
+      </div>
+      <div class="modal-body">
+        <!-- Step Progress -->
+        <div class="builder-steps">
+          <div class="step-indicator active" id="step-ind-1">1. Pick 2 Pickles</div>
+          <div class="step-indicator" id="step-ind-2">2. Pick 2 Podis</div>
+          <div class="step-indicator" id="step-ind-3">3. Pick 1 Sweet</div>
+        </div>
+
+        <!-- Step Content Containers -->
+        <div class="builder-step-content" id="builder-step-1">
+          <h4 data-en="Step 1: Choose 2 Pickles (250g each)" data-te="దశ 1: 2 పచ్చళ్ళను ఎంచుకోండి">Step 1: Choose 2 Pickles (250g each)</h4>
+          <div class="builder-grid" id="builder-pickles-grid"></div>
+        </div>
+
+        <div class="builder-step-content hidden" id="builder-step-2">
+          <h4 data-en="Step 2: Choose 2 Podis (250g each)" data-te="దశ 2: 2 పొడులను ఎంచుకోండి">Step 2: Choose 2 Podis (250g each)</h4>
+          <div class="builder-grid" id="builder-podis-grid"></div>
+        </div>
+
+        <div class="builder-step-content hidden" id="builder-step-3">
+          <h4 data-en="Step 3: Choose 1 Sweet (250g)" data-te="దశ 3: 1 తీపి పదార్థాన్ని ఎంచుకోండి">Step 3: Choose 1 Sweet (250g)</h4>
+          <div class="builder-grid" id="builder-sweets-grid"></div>
+        </div>
+
+        <!-- Selection Summary Bar -->
+        <div class="builder-summary-bar">
+          <div class="selected-items-summary" id="feast-summary-text">
+            Selections: Pick 2 Pickles, 2 Podis, 1 Sweet
+          </div>
+          <div class="feast-price-box">
+            <span class="old-price" id="feast-old-price">₹1,150</span>
+            <span class="new-price" id="feast-new-price">₹899</span>
+            <span class="discount-pill">20% OFF</span>
+          </div>
+        </div>
+      </div>
+      <div class="modal-footer">
+        <button class="btn btn-secondary" id="feast-prev-btn" disabled>Back</button>
+        <button class="btn btn-primary" id="feast-next-btn">Next Step</button>
+        <button class="btn btn-accent hidden" id="feast-add-cart-btn"><i class="fa-solid fa-cart-plus"></i> Add Complete Box to Cart</button>
+      </div>
+    </div>
+  </div>
+
+  <!-- 2. Product Detail Quick-View Modal -->
+  <div class="modal-backdrop" id="product-modal">
+    <div class="modal-card">
+      <button class="close-modal-btn" id="close-product-modal">&times;</button>
+      <div class="product-modal-content" id="product-modal-body">
+        <!-- Injected via JavaScript -->
+      </div>
+    </div>
+  </div>
+
+  <!-- 3. Slide-Out Shopping Cart Drawer -->
+  <div class="cart-drawer-backdrop" id="cart-backdrop"></div>
+  <aside class="cart-drawer" id="cart-drawer">
+    <div class="cart-header">
+      <h3><i class="fa-solid fa-basket-shopping"></i> <span data-en="Your Shopping Bag" data-te="మీ షాపింగ్ బాగ్">Your Shopping Bag</span></h3>
+      <button class="close-cart-btn" id="close-cart-btn">&times;</button>
+    </div>
+    
+    <div class="cart-free-shipping">
+      <div class="shipping-msg" id="shipping-msg">Add ₹300 more for FREE Express Delivery!</div>
+      <div class="progress-bar"><div class="progress-fill" id="shipping-progress"></div></div>
+    </div>
+
+    <div class="cart-items-container" id="cart-items">
+      <!-- Injected via JavaScript -->
+    </div>
+
+    <div class="cart-footer">
+      <div class="promo-code-box">
+        <input type="text" id="promo-input" placeholder="Enter coupon (e.g. MANA10)">
+        <button class="btn btn-secondary" id="apply-promo-btn">Apply</button>
+      </div>
+
+      <div class="cart-totals">
+        <div class="total-row">
+          <span data-en="Subtotal" data-te="సబ్‌టోటల్">Subtotal</span>
+          <span id="cart-subtotal">₹0</span>
+        </div>
+        <div class="total-row text-success hidden" id="discount-row">
+          <span>Discount (MANA10)</span>
+          <span id="cart-discount">-₹0</span>
+        </div>
+        <div class="total-row">
+          <span data-en="Delivery Fee" data-te="డెలివరీ రుసుము">Delivery Fee</span>
+          <span id="cart-shipping">₹79</span>
+        </div>
+        <div class="total-row grand-total">
+          <span data-en="Grand Total" data-te="మొత్తం చెల్లించాల్సింది">Grand Total</span>
+          <span id="cart-grandtotal">₹0</span>
+        </div>
+      </div>
+
+      <button class="btn btn-primary btn-full btn-large" id="checkout-btn">
+        <i class="fa-solid fa-lock"></i> <span data-en="Proceed to Secure Checkout" data-te="చెక్‌అవుట్‌కు వెళ్ళండి">Proceed to Secure Checkout</span>
+      </button>
+    </div>
+  </aside>
+
+  <!-- 4. Checkout & Order Invoice Modal -->
+  <div class="modal-backdrop" id="checkout-modal">
+    <div class="modal-card modal-medium">
+      <div class="modal-header">
+        <h2><i class="fa-solid fa-shield-halved"></i> <span data-en="Checkout & Shipping Details" data-te="షిప్పింగ్ వివరాలు">Checkout & Shipping Details</span></h2>
+        <button class="close-modal-btn" id="close-checkout-modal">&times;</button>
+      </div>
+      <div class="modal-body">
+        <form id="checkout-form">
+          <div class="form-grid">
+            <div class="form-group">
+              <label for="cust-name" data-en="Full Name" data-te="పూర్తి పేరు">Full Name</label>
+              <input type="text" id="cust-name" required placeholder="e.g. Ananya Rao">
+            </div>
+            <div class="form-group">
+              <label for="cust-phone" data-en="Phone / WhatsApp" data-te="ఫోన్ నంబర్">Phone / WhatsApp</label>
+              <input type="tel" id="cust-phone" required placeholder="+91 98765 43210">
+            </div>
+            <div class="form-group span-2">
+              <label for="cust-email" data-en="Email Address" data-te="ఈమెయిల్">Email Address</label>
+              <input type="email" id="cust-email" required placeholder="ananya@example.com">
+            </div>
+            <div class="form-group span-2">
+              <label for="cust-address" data-en="Delivery Address" data-te="చిరునామా">Delivery Address</label>
+              <textarea id="cust-address" rows="2" required placeholder="Flat/House No, Street, Landmark..."></textarea>
+            </div>
+            <div class="form-group">
+              <label for="cust-city" data-en="City / State" data-te="నగరం / రాష్ట్రం">City / State</label>
+              <input type="text" id="cust-city" required placeholder="Hyderabad, Telangana">
+            </div>
+            <div class="form-group">
+              <label for="cust-pincode" data-en="Pincode / Zip Code" data-te="పిన్‌కోడ్">Pincode / Zip Code</label>
+              <input type="text" id="cust-pincode" required placeholder="500081">
+            </div>
+            <div class="form-group span-2">
+              <label data-en="Payment Method" data-te="చెల్లింపు విధానం">Payment Method</label>
+              <div class="payment-options">
+                <label class="pay-option"><input type="radio" name="pay-method" value="upi" checked> <span><i class="fa-solid fa-qrcode"></i> UPI (GPay/PhonePe/Paytm)</span></label>
+                <label class="pay-option"><input type="radio" name="pay-method" value="card"> <span><i class="fa-solid fa-credit-card"></i> Credit/Debit Card</span></label>
+                <label class="pay-option"><input type="radio" name="pay-method" value="cod"> <span><i class="fa-solid fa-hand-holding-dollar"></i> Cash on Delivery</span></label>
+              </div>
+            </div>
+          </div>
+
+          <div class="checkout-summary-box">
+            <span>Payable Amount:</span>
+            <strong id="checkout-payable-amount">₹0</strong>
+          </div>
+
+          <button type="submit" class="btn btn-primary btn-full btn-large">
+            <i class="fa-solid fa-circle-check"></i> <span data-en="Place Order & Download Receipt" data-te="ఆర్డర్ పూర్తి చేయండి & ఇన్వాయిస్ పొందండి">Place Order & Download Receipt</span>
+          </button>
+        </form>
+      </div>
+    </div>
+  </div>
+
+  <!-- 5. Invoice Printable Modal -->
+  <div class="modal-backdrop" id="invoice-modal">
+    <div class="modal-card modal-large print-modal">
+      <div class="invoice-actions no-print">
+        <button class="btn btn-primary" onclick="window.print()"><i class="fa-solid fa-print"></i> Print / Save as PDF</button>
+        <button class="btn btn-secondary" id="close-invoice-btn">Close Window</button>
+      </div>
+
+      <div class="printable-invoice" id="printable-invoice-content">
+        <!-- Injected via JavaScript -->
+      </div>
+    </div>
+  </div>
+
+  <script src="app.js"></script>
+</body>
+</html>
