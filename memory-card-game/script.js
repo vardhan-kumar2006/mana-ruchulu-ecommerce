@@ -93,7 +93,6 @@ const modalTime = document.getElementById("modal-time");
 const modalMoves = document.getElementById("modal-moves");
 const modalStars = document.getElementById("modal-stars");
 const modalPlayAgainBtn = document.getElementById("modal-play-again-btn");
-const shareBtn = document.getElementById("share-btn");
 const diffBtns = document.querySelectorAll(".diff-btn");
 
 // 5. INITIALIZATION
@@ -130,13 +129,6 @@ function setupEventListeners() {
       loadBestScore();
       startNewGame();
     });
-  });
-
-  shareBtn.addEventListener("click", () => {
-    const text = encodeURIComponent(
-      `🎮 I just completed the FlipMatch Memory Challenge in ${formatTime(state.timerSeconds)} with ${state.moves} moves! 🧠\nCan you beat my score? Built with pure HTML5, CSS & JS! #WebDevelopment #JavaScript #MiniProject`
-    );
-    window.open(`https://www.linkedin.com/sharing/share-offsite/?url=${encodeURIComponent(window.location.href)}&summary=${text}`, '_blank');
   });
 }
 
